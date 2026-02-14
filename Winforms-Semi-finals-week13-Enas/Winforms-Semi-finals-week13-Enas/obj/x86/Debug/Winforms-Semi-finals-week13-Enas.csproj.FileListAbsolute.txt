@@ -1,0 +1,9 @@
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\Winforms_Semi_finals_week13_Enas.Form1.resources
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\Winforms_Semi_finals_week13_Enas.Properties.Resources.resources
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\bin\Debug\Winforms-Semi-finals-week13-Enas.exe
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\bin\Debug\Winforms-Semi-finals-week13-Enas.pdb
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\Winforms-Semi-finals-week13-Enas.exe
+C:\Users\User\Documents\jjjjj\Winforms-Semi-finals-week13-Enas\Winforms-Semi-finals-week13-Enas\obj\x86\Debug\Winforms-Semi-finals-week13-Enas.pdb
